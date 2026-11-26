@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>OX 퀴즈 진행자 화면</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="host-container">
+    <h1>유사·무니코틴 팩트체크 OX 퀴즈</h1>
+
+    <!-- 1. 대기 화면 -->
+    <div id="waiting-screen">
+      <h2>학생들이 태블릿으로 접속 중입니다...</h2>
+      <p>접속 인원: <span id="player-count">0</span>명</p>
+      <ul id="player-list"></ul>
+      <button id="start-btn">게임 시작하기</button>
+    </div>
+
+    <!-- 2. 퀴즈 진행 화면 -->
+    <div id="quiz-screen" style="display:none;">
+      <div class="header-info">
+        <span id="q-number">1 / 10</span>
+        <span id="timer">15</span>초
+      </div>
+      <h2 id="q-text">문제가 여기에 표시됩니다.</h2>
+      <p>제출 완료: <span id="answer-count">0</span>명</p>
+      <button id="show-answer-btn">정답 확인하기</button>
+    </div>
+
+    <!-- 3. 결과 및 순위 화면 -->
+    <div id="result-screen" style="display:none;">
+      <h2 id="correct-answer">정답: X</h2>
+      <p id="explanation-text">해설이 여기에 표시됩니다.</p>
+      <h3>실시간 Top 5 순위</h3>
+      <ol id="leaderboard"></ol>
+      <button id="next-btn">다음 문제</button>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

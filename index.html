@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OX 퀴즈 학생용</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="student-container">
+    <!-- 1. 입장 화면 -->
+    <div id="login-screen">
+      <h2>퀴즈방 입장</h2>
+      <input type="text" id="nickname-input" placeholder="이름(닉네임) 입력">
+      <button id="join-btn">입장하기</button>
+    </div>
+
+    <!-- 2. 대기 화면 -->
+    <div id="wait-screen" style="display:none;">
+      <h2 id="wait-msg">선생님이 문제를 시작할 때까지 기다려주세요!</h2>
+    </div>
+
+    <!-- 3. OX 선택 화면 -->
+    <div id="play-screen" style="display:none;">
+      <p id="student-q-num">1번 문제</p>
+      <div class="ox-buttons">
+        <button id="btn-o" class="ox-btn o-btn">O</button>
+        <button id="btn-x" class="ox-btn x-btn">X</button>
+      </div>
+    </div>
+
+    <!-- 4. 개인 결과 화면 -->
+    <div id="feedback-screen" style="display:none;">
+      <h2 id="result-msg">정답입니다!</h2>
+      <p id="student-exp">해설 내용</p>
+      <h3>내 현재 점수: <span id="my-score">0</span>점</h3>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

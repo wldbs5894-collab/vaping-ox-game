@@ -1,0 +1,45 @@
+body {
+  font-family: 'Malgun Gothic', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f6f9;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+  margin-top: 15px;
+}
+
+input {
+  padding: 15px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+
+.ox-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.ox-btn {
+  width: 45%;
+  height: 55vh;
+  font-size: 6rem;
+  border-radius: 20px;
+}
+
+.o-btn { background-color: #2563eb; }
+.x-btn { background-color: #dc2626; }
+#timer { font-size: 2rem; color: #dc2626; font-weight: bold; }
+#q-text { font-size: 2rem; margin: 40px 0; word-break: keep-all; }
